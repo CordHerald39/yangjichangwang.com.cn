@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="养鸡场 · 120 亩山林散养">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdf7ec"/><stop offset="1" stop-color="#eaf6e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#sky)"/>
+  <circle cx="640" cy="120" r="62" fill="#f6d488" opacity=".85"/>
+  <path d="M0 340 L180 230 L320 320 L460 250 L620 330 L800 250 L800 480 L0 480Z" fill="#2f7a3f" opacity=".28"/>
+  <path d="M0 400 L200 330 L380 400 L560 340 L800 410 L800 480 L0 480Z" fill="#2f7a3f" opacity=".55"/>
+  <g fill="none" stroke="#2f7a3f" stroke-width="4" opacity=".8">
+    <circle cx="300" cy="300" r="46"/><circle cx="300" cy="300" r="20"/>
+    <circle cx="500" cy="290" r="38"/><circle cx="500" cy="290" r="16"/>
+  </g>
+  <text x="60" y="120" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="46" font-weight="700" fill="#2f7a3f">养鸡场 · 120 亩山林散养</text>
+  <text x="60" y="170" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="24" fill="#4a4238">yangjichangwang.com.cn</text>
+</svg>

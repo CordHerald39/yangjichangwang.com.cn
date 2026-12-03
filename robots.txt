@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# 静态站，目录即路径，无参数化 URL
+
+Sitemap: https://yangjichangwang.com.cn/sitemap.xml

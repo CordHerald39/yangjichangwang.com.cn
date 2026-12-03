@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="养鸡场">
+  <defs><radialGradient id="g" cx="34%" cy="28%"><stop offset="0" stop-color="#fff6dc"/><stop offset=".62" stop-color="#f6d488"/><stop offset="1" stop-color="#e8a72c"/></radialGradient></defs>
+  <circle cx="32" cy="32" r="30" fill="url(#g)"/>
+  <circle cx="32" cy="36" r="13" fill="none" stroke="#8a5a2b" stroke-width="2.6"/>
+  <circle cx="32" cy="36" r="5.5" fill="#c8860d"/>
+  <path d="M32 12c4 0 7 3.4 7 8h-14c0-4.6 3-8 7-8z" fill="#2f7a3f"/>
+</svg>
